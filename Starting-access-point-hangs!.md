@@ -107,5 +107,5 @@ On another terminal, start hostapd on the secondary interface:
 ```
 hostapd ~/Desktop/hostapd.conf
 ```
-If everything succeeded, you should see mdk3 and hostapd running and working without stopping.
+If everything succeeded, you should see mdk4 and hostapd running and working without stopping.
 If everything succeeded, fluxion should work fine.
