@@ -10,6 +10,8 @@
 ## Linux Driver for USB WiFi Adapters that are based on the RTL8812AU Chipset.
 https://github.com/morrownr/8812au-20210629
 
+## For users rocking an old realtek adapter based on rtl8187 chipset you need a patch to support master mode and packet injection.
+https://github.com/xpz3/backports-rtl8187
 
 Follow the installation instructions of driver, respectively.
 
