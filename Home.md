@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/usama7628674/fluxion-1/blob/Python-DNS/logos/logo.jpg?raw=true" /></p>
+<p align="center"><img src="https://github.com/usama7628674/fluxion-1/blob/master/logos/logo.jpg?raw=true" /></p>
 
 # Fluxion Wiki
 
